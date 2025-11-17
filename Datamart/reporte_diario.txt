@@ -1,0 +1,20 @@
+
+    📊 REPORTE DIARIO - ANÁLISIS DE NOTICIAS
+    ==================================================
+    
+    RESUMEN EJECUTIVO:
+    • Total de noticias procesadas: 3,152
+    • Fuentes activas: 3
+    • Autores únicos: 213
+    • Tasa de calidad (imágenes válidas): 100.0%
+    
+    TOP PERFORMERS:
+    • Fuente con mayor producción: elcomercio
+    • Autor más activo: Redacción
+    • Mejor calidad de imágenes: elcomercio
+    
+    RECOMENDACIONES:
+    • Considerar aumentar cobertura de: otro
+    • Revisar autores con baja producción
+    • Monitorear calidad de contenido
+    

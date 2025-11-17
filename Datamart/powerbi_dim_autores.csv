@@ -1,0 +1,214 @@
+autor,autor_id,total_noticias,longitud_promedio_titulo,origen_principal
+Karem Barboza Quiroz,1,29,96.93,elcomercio
+Alexander Villarroel Zurita,2,24,89.75,elcomercio
+Thalía Cadenas,3,9,98.78,elcomercio
+Víctor Reyes Parra,4,32,93.25,elcomercio
+Juan Pablo León,5,1,53.0,otro
+Agencia EFE,6,43,88.51,elcomercio
+Carlos Gonzales,7,11,97.55,elcomercio
+Christian Mestanza Arquiñigo,8,13,90.77,elcomercio
+Redacción,9,730,88.52,elcomercio
+Claudia Inga Martínez,10,30,94.83,elcomercio
+Marco Quilca León,11,17,99.94,elcomercio
+María Rosa Villalobos,12,23,98.17,elcomercio
+Milenka Duarte,13,6,92.33,elcomercio
+Fiorella Gil Mena,14,18,93.78,elcomercio
+Alejandra Garboza,15,8,95.12,elcomercio
+Juan Luis Del Campo,16,16,88.44,elcomercio
+Silvia García Guillén,17,1,81.0,elcomercio
+Sonia del Águila,18,8,86.25,elcomercio
+Carlos Batalla,19,12,90.42,elcomercio
+Renzo Giner Vásquez,20,19,91.32,elcomercio
+José Cayetano Chávez,21,18,91.67,elcomercio
+Roger Zuzunaga Ruiz,22,37,100.68,elcomercio
+Fernanda Huapaya,23,21,102.95,elcomercio
+Corresponsales Escolares,24,3,79.33,elcomercio
+Gladys Pereyra Colchado,25,9,87.67,elcomercio
+Nuevas Narrativas EC,26,1,108.0,elcomercio
+Paolo Valdivia,27,17,81.53,elcomercio
+Leslie A. Galván,28,11,96.09,elcomercio
+Norka Peralta,29,1,79.0,elcomercio
+Melvyn Arce Ruiz,30,3,91.67,elcomercio
+Andrés Manrique,31,8,105.5,elcomercio
+Marcelo López Chavez,32,4,106.0,elcomercio
+Redacción EC,33,60,90.17,elcomercio
+Maritza Saenz,34,30,93.77,elcomercio
+Melissa Rodríguez Enciso,35,34,93.59,elcomercio
+Instituto Peruano de Economía (IPE),36,11,87.18,elcomercio
+Estuardo Ortiz,37,1,17.0,elcomercio
+Roque Benavides,38,1,52.0,elcomercio
+Inés Temple,39,1,26.0,elcomercio
+Milagros Asto Sánchez,40,14,92.14,elcomercio
+Guillermo Vera Ayala,41,24,103.96,elcomercio
+Daniel Bedoya Ramos,42,16,106.19,elcomercio
+Diego Barrio de Mendoza,43,2,97.5,elcomercio
+Martín Calderón,44,23,90.52,elcomercio
+Raúl Castillo,45,8,95.88,elcomercio
+José Antonio Bragayrac,46,13,97.92,elcomercio
+Carlos Lázaro,47,10,106.3,elcomercio
+Christian Silva,48,21,97.62,elcomercio
+Sonia Del Águila,49,7,107.0,elcomercio
+Noé Yactayo,50,11,95.09,elcomercio
+Martín Hidalgo,51,1,87.0,elcomercio
+Fernando Vivas,52,11,86.09,elcomercio
+Francisco Sanz Gutiérrez,53,2,103.0,elcomercio
+Felipe Casapía Coello,54,12,102.08,elcomercio
+René Zubieta Pacco,55,1,92.0,elcomercio
+Jean Pierre Maraví Coppa,56,16,93.81,elcomercio
+Ángel Navarro Quevedo,57,7,96.0,elcomercio
+Renato Cardenas C.,58,4,127.0,elcomercio
+Gisella López Lenci,59,6,103.0,elcomercio
+Abby Ardiles,60,4,77.5,elcomercio
+Milagros Leiva,61,6,81.67,elcomercio
+Redacción El Comercio,62,39,91.69,elcomercio
+Juan Saldarriaga,63,18,92.44,elcomercio
+Sebastian Ortiz Martínez,64,38,96.95,elcomercio
+Martin Hidalgo,65,9,82.22,elcomercio
+Hernán Medrano Marin,66,19,90.89,elcomercio
+Rogger Fernández,67,6,95.17,elcomercio
+Paola Villar y María Rosa Villalobos,68,3,76.67,elcomercio
+Oscar Guerrero Tello,69,3,104.33,elcomercio
+Jorge Villanes,70,3,108.67,elcomercio
+Juan Carlos Fangacio Arakaki,71,4,96.5,elcomercio
+Pierina Denegri Davies,72,9,91.89,elcomercio
+Jasson Curi Chang,73,8,99.25,elcomercio
+Agencia AFP,74,15,83.8,elcomercio
+Fernando Roca Canales,75,8,94.38,elcomercio
+Jesus Osorio Calderon,76,1,92.0,elcomercio
+Jorge Chávez Noriega,77,10,98.9,elcomercio
+Ronie Bautista,78,17,106.88,elcomercio
+Angela Espinoza Hermoza,79,1,67.0,elcomercio
+Pedro Ortiz Bisso,80,1,118.0,elcomercio
+Agencia Europa Press,81,1,99.0,elcomercio
+Nelly Osco,82,6,91.33,elcomercio
+Alfonso Rivadeneyra García,83,7,92.86,elcomercio
+Christian Cruz Valdivia,84,8,94.25,elcomercio
+Renato Cisneros,85,2,95.5,elcomercio
+Paola Villar S.,86,11,86.64,elcomercio
+Agencia AP,87,1,96.0,elcomercio
+Patricia Castañeda Alva,88,1,55.0,elcomercio
+Consejo Privado de Competitividad,89,1,64.0,elcomercio
+Diana Gonzales Obando,90,9,95.11,elcomercio
+Melissa Tejada,91,1,116.0,elcomercio
+Oscar García,92,10,102.9,elcomercio
+Héctor Villalobos,93,6,63.0,elcomercio
+Enzo Mori,94,3,114.33,elcomercio
+Iris Mariscal Herrera,95,8,79.88,peru21
+ALVARO REYES QUINTEROS,96,10,81.4,peru21
+NATALIA LIZAMA,97,25,77.64,peru21
+ANDRÉS ROMAÑA,98,53,79.45,peru21
+JUNIOR ZAGACETA VALVERDE,99,33,76.21,peru21
+NICOLÁS CASTILLO ARÉVALO,100,17,80.12,peru21
+CRIS VÍLCHEZ,101,22,84.95,peru21
+EDUARDO QUISPE,102,3,46.0,peru21
+JOMA GÁLAGA,103,6,65.17,peru21
+VERY NAVARRO,104,60,75.93,peru21
+IRIS MARISCAL HERRERA,105,19,68.68,peru21
+REDACCIÓN PERÚ21,106,35,72.77,peru21
+KRISTHEL VALDIVIEZO,107,62,80.97,peru21
+JAIME BEDOYA,108,5,38.4,peru21
+ALVARO TRENEMAN,109,52,80.44,peru21
+FELIPE QUELOPANA,110,79,76.85,peru21
+Jhosselyn Molero,111,29,84.34,peru21
+JHOSSELYN MOLERO,112,60,86.47,peru21
+Alvaro Treneman,113,14,86.07,peru21
+KATHERINE LLANOS FAJARDO,114,76,83.37,peru21
+Very  Navarro,115,18,74.06,peru21
+ESTHER VARGAS,116,120,81.75,peru21
+INÉS GARCÍA-BELAUNDE BEDOYA,117,15,63.73,peru21
+WUF,118,1,58.0,elcomercio
+Jorge Falen,119,5,86.6,elcomercio
+Laboratorio de Periodismo de la UPC y El Comercio,120,1,62.0,elcomercio
+Leonardo Ledesma Watson,121,1,69.0,elcomercio
+Esther Vargas,122,31,78.94,peru21
+EDITORIAL PERÚ21,123,25,19.44,peru21
+JUAN CARLOS CHAMORRO,124,18,66.83,peru21
+ALDO MARIÁTEGUI,125,26,38.27,peru21
+FABIANA SANCHEZ,126,23,66.3,peru21
+OSCAR QUISPE,127,11,75.82,peru21
+LUIS VILLANUEVA,128,11,75.18,peru21
+MIJAIL PALACIOS YÁBAR,129,15,63.73,peru21
+Mijail Palacios Yábar,130,21,74.14,peru21
+PIERRE JEANNEAU,131,38,89.95,peru21
+Kristhel Valdiviezo,132,7,75.14,peru21
+Natalia  Lizama,133,1,88.0,peru21
+Redacción Perú21,134,15,84.0,peru21
+Rodrigo Andrade Rodríguez,135,5,90.2,elcomercio
+Redacción PERÚ21,136,8,69.5,peru21
+MAYRA CALDERÓN CORNEJO,137,3,73.0,peru21
+Joao Muñoz Tineo,138,2,73.5,elcomercio
+Martín Acosta González,139,1,85.0,elcomercio
+Katherine Llanos Fajardo,140,7,88.86,peru21
+Junior Zagaceta Valverde,141,17,72.47,peru21
+Mayra Calderón Cornejo,142,2,76.5,peru21
+Joma Gálaga,143,2,81.0,peru21
+Alvaro Reyes Quinteros,144,4,78.5,peru21
+Juan Carlos Chamorro,145,9,74.0,peru21
+Eduardo Quispe,146,3,52.33,peru21
+Jairo Rúa,147,4,98.0,elcomercio
+RICHARD ARCE,148,4,48.75,peru21
+Perú Sostenible,149,1,117.0,elcomercio
+Miguel Gutiérrez R.,150,1,96.0,elcomercio
+Karem Barboza,151,1,93.0,elcomercio
+CARLOS CABANILLAS,152,10,71.2,peru21
+Gino Alva Olivera,153,3,94.0,elcomercio
+VALERIE VÁSQUEZ DE VELASCO,154,1,76.0,peru21
+RICARDO MONZÓN KCOMT,155,10,70.3,peru21
+MARIO GUERRERO,156,1,50.0,peru21
+REDACCIÓN,157,3,54.67,peru21
+Mayté Ciriaco Ruiz,158,2,98.5,elcomercio
+Ricardo Monzón Kcomt,159,1,70.0,peru21
+Sandra Morales Gonzales,160,3,110.0,elcomercio
+Oscar Quispe,161,4,79.75,peru21
+PATRICIA QUISPE,162,16,80.94,peru21
+Pierre  Jeanneau,163,1,95.0,peru21
+Colab 21,164,1,85.0,peru21
+Sileña Cisneros,165,2,83.0,elcomercio
+Luis Villanueva,166,3,82.67,peru21
+FERNANDO LINO,167,5,75.8,peru21
+Delsy Loyola Jorge,168,2,91.5,elcomercio
+SILVANA DE LOS HEROS,169,1,75.0,peru21
+Nora Sugobono,170,1,124.0,elcomercio
+Maca Bustamante,171,2,75.0,elcomercio
+César Quispe Alcócer,172,2,90.5,elcomercio
+Jean Pierre Maraví,173,1,119.0,elcomercio
+Cris Vílchez,174,3,113.33,peru21
+Andrés Romaña,175,5,77.8,peru21
+José Carlos Requena,176,2,53.5,elcomercio
+CECILIA VALENZUELA,177,1,21.0,peru21
+Felipe Quelopana,178,44,76.09,peru21
+Julio Vizcarra Torres,179,1,103.0,elcomercio
+Bruno Ortiz Bisso,180,1,95.0,elcomercio
+Sebastián Ramírez Mendoza,181,9,90.78,elcomercio
+ERNESTO BANCALARI,182,1,29.0,peru21
+Gabriela Delgado,183,1,91.0,elcomercio
+Celeste Pérez,184,1,76.0,elcomercio
+Carla Ocaña,185,2,122.0,elcomercio
+María Rosa Villalobos y Paola Villar,186,2,74.0,elcomercio
+BBC News Mundo,187,1,127.0,elcomercio
+Pedro Bustamante,188,2,74.5,elcomercio
+Juan Paredes Castro,189,1,74.0,elcomercio
+ELIANA HUACO VALENZUELA,190,1,88.0,peru21
+JAVIER ZAPATA,191,6,63.5,peru21
+Inés García-Belaunde Bedoya,192,4,61.0,peru21
+Oscar Bermeo Ocaña,193,1,99.0,elcomercio
+Roger Hernández Sánchez,194,1,67.0,elcomercio
+Apoyo Consultoría,195,1,98.0,elcomercio
+OSCAR M. QUISPE,196,1,86.0,peru21
+Omar Arbulú,197,2,88.5,peru21
+Milagros Vera Colens,198,1,67.0,elcomercio
+Jorge Castillo Zanabria,199,1,76.0,elcomercio
+Patricia Quispe,200,2,82.5,peru21
+Miguel Villegas,201,2,105.0,elcomercio
+Marco Quilca y Jean Pierre Maraví,202,1,116.0,elcomercio
+Judith Vicente,203,1,114.0,elcomercio
+CARLOS GALDÓS,204,1,55.0,peru21
+ANTONIO HUME,205,1,66.0,peru21
+Fabrizio Monge,206,1,71.0,elcomercio
+Miguel Rocca,207,1,97.0,elcomercio
+Fernando Lino,208,1,92.0,peru21
+COLAB 21,209,2,74.0,peru21
+Enrique Planas,210,1,86.0,elcomercio
+Melvyn Arce,211,1,91.0,elcomercio
+José Templo,212,1,86.0,elcomercio
+Piero Hatto,213,1,87.0,elcomercio

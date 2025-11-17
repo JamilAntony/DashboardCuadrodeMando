@@ -1,0 +1,4 @@
+origen,origen_id,total_noticias,autores_unicos,imagenes_validas,longitud_promedio_titulo,porcentaje_imagenes_validas
+elcomercio,1,1897,138,1897,91.768581971534,100.0
+otro,2,1,1,1,53.0,100.0
+peru21,3,1254,74,1254,76.01754385964912,100.0

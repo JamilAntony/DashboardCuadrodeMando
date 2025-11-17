@@ -1,0 +1,20 @@
+
+    CONFIGURACIÓN RECOMENDADA PARA POWER BI:
+
+    1. IMPORTAR ARCHIVOS:
+       - powerbi_datos_principal.csv como 'Hechos_Noticias'
+       - powerbi_dim_autores.csv como 'Dim_Autores'
+       - powerbi_dim_origenes.csv como 'Dim_Origenes'
+       - powerbi_dim_fechas.csv como 'Dim_Fechas'
+
+    2. RELACIONES RECOMENDADAS:
+       - Hechos_Noticias[autor_id] → Dim_Autores[autor_id]
+       - Hechos_Noticias[origen_id] → Dim_Origenes[origen_id]
+       - Hechas_Noticias[fecha] → Dim_Fechas[fecha] (cuando tengas fechas reales)
+
+    3. KPIs SUGERIDOS:
+       - Total noticias por origen
+       - Tasa de imágenes válidas
+       - Producción por autor
+       - Evolución temporal de la calidad
+    
